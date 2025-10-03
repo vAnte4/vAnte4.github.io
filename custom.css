@@ -1,0 +1,85 @@
+
+:root{
+  --brand-purple:#5a2bd6;
+  --brand-green:#2bb673;
+  --brand-purple-700:#4a22b3;
+  --brand-grad: linear-gradient(90deg, var(--brand-green) 0%, var(--brand-purple) 100%);
+  --brand-grad-vert: linear-gradient(180deg, var(--brand-green) 0%, var(--brand-purple-700) 100%);
+}
+
+/* Espaciado coherente entre secciones */
+.section-gap{padding: 60px 0;}
+
+/* TITULOS morado */
+.section-title{
+  color: var(--brand-purple);
+  font-weight: 700;
+}
+
+/* NAVBAR con degradado */
+.navbar.nav-grad{
+  background: var(--brand-grad);
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+  backdrop-filter: saturate(140%) blur(6px);
+}
+.navbar.nav-grad .navbar-brand,
+.navbar.nav-grad .nav-link{
+  color:#fff;
+}
+.navbar.nav-grad .nav-link.active,
+.navbar.nav-grad .nav-link:hover{
+  opacity:.9;
+  color:#fff;
+}
+.navbar.nav-grad .dropdown-menu{
+  border:0;
+  box-shadow: 0 10px 24px rgba(0,0,0,.15);
+}
+.navbar.nav-grad .dropdown-item:hover{
+  background: rgba(90,43,214,.08);
+  color: var(--brand-purple);
+}
+
+/* Cards */
+.card .btn.btn-primary{
+  background-color: var(--brand-purple);
+  border-color: var(--brand-purple);
+}
+.card .btn.btn-primary:hover{
+  background-color: var(--brand-purple-700);
+  border-color: var(--brand-purple-700);
+}
+
+/* CONTACTO: tarjeta con degradado y campos claros */
+.gradient-card{
+  background: var(--brand-grad);
+  color:#fff;
+  border:0;
+}
+.gradient-card .form-label{ color:#fff; }
+.gradient-card .form-control{
+  background: rgba(255,255,255,.95);
+  border-color: rgba(255,255,255,.7);
+}
+.gradient-card .form-control:focus{
+  border-color: var(--brand-purple);
+  box-shadow: 0 0 0 .25rem rgba(90,43,214,.25);
+}
+.gradient-card .btn.btn-primary{
+  background-color:#0d6efd;
+  border-color:#0d6efd;
+}
+
+/* Footer con degradado */
+.footer-grad{
+  background: var(--brand-grad-vert);
+  color:#fff;
+}
+.footer-grad a{ color:#fff; }
+.footer-grad a:hover{ color:#e6e6ff; }
+
+/* Utilidades */
+.object-fit-cover{ object-fit:cover; }
+
+/* Logo tamaño controlado */
+.brand-logo{height:42px; width:auto;}
